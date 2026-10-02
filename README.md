@@ -1,7 +1,7 @@
 # T-cihaz-
 # DIY Smart Tracking Device (Akıllı Takip Cihazı) 🔋🛰️
 
-Bu proje; düşük güç tüketimi, taşınabilirlik ve maliyet optimizasyonu odaklı, uçtan uca geliştirilmiş donanımsal bir lokasyon izleme/takip cihazı (Airtag alternatifi) prototipidir. Proje kapsamında hem donanım entegrasyonu (devre/batarya süreçleri) hem de mikrodenetleyici seviyesinde firmware (gömülü yazılım) geliştirme süreçleri uygulanmıştır.
+Bu proje; düşük güç tüketimi, taşınabilirlik ve maliyet optimizasyonu odaklı, uçtan uca geliştirilmiş donanımsal bir lokasyon izleme/takip cihazı (Airtag alternatifi) prototipidir. Proje kapsamında hem donanım entegrasyonu (devre/batarya süreçleri) hem de mikrodenetleyici seviyesinde firmware (gömülü yazılım) geliştirme süreçleri uygulanmıştır .
 
 ## ⚙️ Teknik Özellikler & Donanım Mimarisi
 
