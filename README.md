@@ -8,7 +8,7 @@ Bu proje; düşük güç tüketimi, taşınabilirlik ve maliyet optimizasyonu od
 - **Mikrodenetleyici:** ESP32-C3 Super Mini (Kompakt yapısı ve dahili BLE/Wi-Fi desteği nedeniyle tercih edilmiştir).
 - **Güç Yönetimi:** Taşınabilirliği sağlamak amacıyla özel batarya entegrasyonu ve düşük güç tüketimi (Low Power/Deep Sleep) optimizasyonları.
 - **Haberleşme:** BLE (Bluetooth Low Energy) protokolü kullanılarak akıllı telefonlar ve çevre cihazlar tarafından dinamik olarak algılanabilme yeteneği.
-- **Donanım İşçiliği:** Devre tasarımı, bileşenlerin lehimlenmesi ve fiziksel prototip montaj süreçleri uçtan uca manuel olarak gerçekleştirilmiştir.
+- **Donanım İşçiliği:** Devre tasarımı, bileşenlerin lehimlenmesi ve fiziksel prototip montaj süreçleri uçtan uca manuel olarak  gerçekleştirilmiştir.
 
 ## 🛠️ Kullanılan Teknolojiler
 
